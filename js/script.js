@@ -36,3 +36,24 @@ if (form) {
 	});
 }
 
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+	event.preventDefault();
+	let name = document.getElementById("name").value;
+	let email = document.getElementById("email").value;
+	let selectedReason =
+    	document.querySelector('input[name="contactReason"]:checked');
+	let message = document.getElementById("message");
+	if (
+    	name === "" ||
+    	email === "" ||
+    	!selectedReason
+	) {
+    	message.textContent =
+        	"Please complete all fields and select a reason for contact.";
+    	message.style.color = "red";
+	} else {
+    	message.textContent =
+        	"Form submitted successfully!";
+    	message.style.color = "green";
+	}
+});

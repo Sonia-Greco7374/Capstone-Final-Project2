@@ -61,3 +61,12 @@ nav ul{
 }
 }
 
+input[type="radio"] {
+	margin-right: 5px;
+}
+form h3 {
+	margin-top: 15px;
+}
+form label {
+	margin-right: 10px;
+}

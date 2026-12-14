@@ -28,21 +28,41 @@
 <section>
 	<h2>Contact Form</h2>
 	<form id="contactForm">
-    	<label for="name">Name</label>
-    	<input type="text" id="name" name="name" required>
-    	<label for="email">Email</label>
-    	<input type="email" id="email" name="email" required>
-    	<h3>Reason for Contact</h3>
-    	<input type="radio" id="question" name="contactReason" value="Question">
-    	<label for="question">Question</label>
-    	<input type="radio" id="project" name="contactReason" value="Project Inquiry">
-    	<label for="project">Project Inquiry</label>
-    	<input type="radio" id="feedback" name="contactReason" value="Feedback">
-    	<label for="feedback">Feedback</label>
-    	<br><br>
-    	<button type="submit">Submit</button>
-    	<p id="message" aria-live="polite"></p>
-	</form>
+
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name">
+    <span id="nameError" class="error"></span>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email">
+    <span id="emailError" class="error"></span>
+
+    <h3>Reason for Contact</h3>
+
+    <input type="radio" id="question" name="contactReason" value="Question">
+    <label for="question">Question</label>
+
+    <input type="radio" id="project" name="contactReason" value="Project Inquiry">
+    <label for="project">Project Inquiry</label>
+
+    <input type="radio" id="feedback" name="contactReason" value="Feedback">
+    <label for="feedback">Feedback</label>
+
+    <span id="radioError" class="error"></span>
+
+    <br><br>
+
+    <label for="userMessage">Message</label>
+    <textarea id="userMessage" name="userMessage" rows="5" cols="40"></textarea>
+    <span id="messageError" class="error"></span>
+
+    <br><br>
+
+    <button type="submit">Submit</button>
+
+    <p id="message" aria-live="polite"></p>
+
+</form>
 
 </section>
 </main>
